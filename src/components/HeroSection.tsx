@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, BarChart3 } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
-import profilePhoto from "@/assets/profile-photo.jpg";
+import profilePhoto from "@/assets/profile-photo.png";
 
 const HeroSection = () => {
   return (
@@ -39,7 +39,7 @@ const HeroSection = () => {
             </h1>
 
             <p className="text-lg leading-relaxed mb-8 max-w-lg" style={{ color: "hsl(220, 15%, 70%)" }}>
-              Empowering investors with data-driven equity analysis, portfolio management, 
+              Empowering investors with data-driven equity analysis, portfolio management,
               and strategic investment guidance in Nepal's growing capital market.
             </p>
 
